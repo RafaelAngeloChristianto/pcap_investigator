@@ -1,0 +1,24 @@
+Phase 1 — Network Statistics
+- Total packets
+- Unique IP addresses
+- IP occurrence counts
+- Top 10 communicating IPs
+
+Phase 2 — Protocol Analysis
+- TCP, UDP, ICMP statistics
+- HTTP and DNS traffic identification
+- TCP port distribution
+- IPv4 vs IPv6 statistics
+
+Phase 3 — Threat Hunting
+- Identify unusual connection patterns
+- Detect port scanning behaviour
+- Identify potential DNS anomalies
+- Detect unusually frequent connections
+- Flag suspicious external IPs for investigation
+
+Phase 4 — Reporting
+- Generate structured JSON reports
+- Export results to CSV
+- Provide investigation summaries
+- Include timestamps and evidence for suspicious activity
